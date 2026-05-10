@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+easyocr
+opencv-python
+groq
+sqlalchemy
+psycopg2-binary
+python-multipart
+pydantic-settings
+python-dotenv
+pillow
+pdf2image
+matplotlib
+plotly
+jinja2
